@@ -1,0 +1,4 @@
+poc
+*.exe
+output/
+*.txt
